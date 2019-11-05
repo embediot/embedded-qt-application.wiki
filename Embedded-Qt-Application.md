@@ -1,1 +1,1 @@
-Welcome to the embedded-linux-qt-application wiki!
+Welcome to the embedded-qt-application wiki
